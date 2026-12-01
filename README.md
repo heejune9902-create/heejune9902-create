@@ -8,7 +8,7 @@ M.S. in Digital Health (Sungkyunkwan University), with prediction models built o
 | Project | What it shows |
 |---|---|
 | [data-engineering](https://github.com/heejune9902-create/data-engineering) | Spark batch with Airflow, and CDC streaming (Postgres, Debezium, Kafka) tested against 7 injected failures |
-| [MSBOS](https://github.com/heejune9902-create/MSBOS) | Transfusion demand prediction on 36,059 surgeries from 2 tertiary hospitals: 11–34% lower RMSE than the MSBOS standard in the submitted manuscript (under revision at PLOS ONE; figures may change) |
+| [msbos-transfusion-prediction](https://github.com/heejune9902-create/msbos-transfusion-prediction) | Transfusion demand prediction on 36,059 surgeries from 2 tertiary hospitals: 11–34% lower RMSE than the MSBOS standard in the submitted manuscript (under revision at PLOS ONE; figures may change) |
 | [comment-guard](https://github.com/heejune9902-create/comment-guard) | A moderation service I run on GCP: 96.6% hiding precision, with a distilled ML model in shadow |
 | [prompt-architect](https://github.com/heejune9902-create/prompt-architect) | A Claude skill that designs prompts and agent harnesses, with evidence-graded method modules |
 
